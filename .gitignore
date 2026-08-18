@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Anaconda
+anaconda_projects/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw client data
+data/*.csv
+data/*.xlsx
+data/*.parquet
+
+# Credentials
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
