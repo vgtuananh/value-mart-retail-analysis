@@ -241,17 +241,16 @@ value-mart-retail-analysis/
 |-- sql/
 |   |-- 01_schema.sql
 |   |-- 02_load_data.sql
-|   `-- 03_analysis_queries.sql
 |
 |-- notebooks/
 |   `-- valuemart_analysis.ipynb
 |
 |-- docs/
 |   |-- ValueMart_Analysis_Report.pdf
-|   `-- ValueMart_Presentation.pdf
+|   `-- ValueMart_Insights.pdf
 |
 |-- images/
-|   `-- project visualisations
+|   `-- Database_schema.png
 |
 `-- data/
     `-- README.md
@@ -270,7 +269,7 @@ Anyone reproducing the project will need to provide compatible source data or ad
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/value-mart-retail-analysis.git
+git clone https://github.com/vgtuananh/value-mart-retail-analysis.git
 cd value-mart-retail-analysis
 ```
 
